@@ -58,29 +58,29 @@ _Máquina dedicada (puede ser virtual) con:_
 
 ***
 
-
-Seguridad de red
+## Seguridad de red
 Definimos un puerto distinto para los bootnodes y el resto de los nodos (para poder correr un bootnode en la misma dirección IP que un gateway):
 
 Los nodos generales (selladores, gateways, transaccionales, etc) escuchan en el port TCP 30303 y corren el discovery en el port UDP 30303
 Los bootnodes usan el port UDP 30301 para el discovery
 
 
-Conectividad a Internet
+* Conectividad a Internet
 Completar....
 
-Seguridad de cuentas
+* Seguridad de cuentas
 Completar....
 
-Nodo en Testnet:
-Máquina virtual con:
+* Nodo en Testnet:
+> Máquina virtual con:
 
-1-2 vCPU
-2GB de RAM
-40GB de espacio en disco
-Placa de red de 100Mbps
-Ubuntu Server o Debian
-Dirección IPv4 fija pública
-Dirección IPv6 fija pública (opcional)
-/home/bfa en un LVM2
-Si hay firewall/iptables, un puerto dedicado UDP&TCP
+> 1-2 vCPU
+> 2GB de RAM
+> 40GB de espacio en disco
+> Placa de red de 100Mbps
+> Ubuntu Server o Debian
+> Dirección IPv4 fija pública
+> Dirección IPv6 fija pública (opcional)
+
+/home/bfa (as example) en un LVM2
+> Si hay firewall/iptables, un puerto dedicado UDP&TCP
