@@ -233,13 +233,13 @@ You can search users by creation date time range with:
 GET /users?created_before=2001-01-02T00:00:00.060Z&created_after=1999-01-02T00:00:00.060
 ```
 
-You can filter by [custom attributes](custom_attributes.md) with:
+You can filter by [[custom attributes](custom_attributes.md)](https://github.com/gastondacruz21/BlockSpain/wiki/custom_attributes.md) with:
 
 ```
 GET /users?custom_attributes[key]=value&custom_attributes[other_key]=other_value
 ```
 
-You can include the users' [custom attributes](custom_attributes.md) in the response with:
+You can include the users' [[custom attributes](custom_attributes.md)](https://github.com/gastondacruz21/BlockSpain/wiki/custom_attributes.md) in the response with:
 
 ```
 GET /users?with_custom_attributes=true
