@@ -41,24 +41,3 @@ Personal access tokens can be created with one or more scopes that allow various
 | `read_repository` | Allows read-access (pull) to the repository through git clone. |Scope
 Description
 
-
-
-
-read_user
-Allows access to the read-only endpoints under /users. Essentially, any of the GET requests in the [Users API](https://github.com/gastondacruz21/api/users.md) are allowed ([introduced][ce-5951] in GitLab 8.15).
-
-
-api
-Grants complete access to the API and Container Registry (read/write) ([introduced](https://gitlab.com/gitlab-org/gitlab-ce/merge_requests/5951) in GitLab 8.15). Required for accessing Git repositories over HTTP when 2FA is enabled.
-
-
-read_registry
-Allows to read (pull) [container registry](https://github.com/gastondacruz21/BlockSpain/project/container_registry.md) images if a project is private and authorization is required ([introduced](https://gitlab.com/gitlab-org/gitlab-ce/merge_requests/11845) in GitLab 9.3).
-
-
-sudo
-Allows performing API actions as any user in the system (if the authenticated user is an admin) ([introduced](https://gitlab.com/gitlab-org/gitlab-ce/merge_requests/14838) in GitLab 10.2).
-
-
-read_repository
-Allows read-access (pull) to the repository through git clone.
